@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Smart Receipt Ledger",
+    "slug": "smart-receipt-ledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "srl",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.srl.smartreceiptledger",
+      "infoPlist": {
+        "NSCameraUsageDescription": "此 App 需要使用相機掃描發票",
+        "NSPhotoLibraryUsageDescription": "此 App 需要存取相簿以選擇發票圖片",
+        "NSPhotoLibraryAddUsageDescription": "此 App 需要將掃描的發票儲存到相簿"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.srl.smartreceiptledger"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "此 App 需要使用相機掃描發票"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "此 App 需要存取相簿以選擇發票圖片"
+        }
+      ],
+      "expo-font",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "vision-ocr",
+  "version": "1.0.0",
+  "description": "iOS Vision Framework OCR module for Expo",
+  "main": "index.ts",
+  "types": "index.ts",
+  "license": "MIT",
+  "author": "Smart Receipt Ledger",
+  "homepage": "https://github.com/user/smart-receipt-ledger",
+  "peerDependencies": {
+    "expo": "*"
+  }
+}
